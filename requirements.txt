@@ -1,0 +1,5 @@
+numpy
+yfinance
+matplotlib
+scikit-learn
+tensorflow
